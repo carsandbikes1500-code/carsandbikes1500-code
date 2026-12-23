@@ -1,16 +1,16 @@
-## Hi there 👋
+# BUS-SIMULATOR.ID
 
-<!--
-**carsandbikes1500-code/carsandbikes1500-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bus Simulator Indonesia APK and Mod APK game download notes, bus livery designs and mod assets.
 
-Here are some ideas to get you started:
+## Livery assets
+- Yudistira, Srikandi and Bimasena PNG liveries (1024 template)
+- Nakula-Sadewa and Arjuna PNG liveries (2048 template)
+- Kerala and Indonesian operator style livery designs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mod assets
+- Bus mod import notes and template references
+- Livery application guides: applying a livery costs 15,000 coins or watching an ad; importing a mod costs 30,000 coins or watching an ad
+
+## Guides
+- Installing the game download and applying a livery PNG without losing sharpness
+- Choosing the right template size so livery text stays readable in game
