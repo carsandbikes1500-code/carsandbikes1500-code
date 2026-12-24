@@ -14,3 +14,4 @@ Bus Simulator Indonesia APK and Mod APK game download notes, bus livery designs 
 ## Guides
 - Installing the game download and applying a livery PNG without losing sharpness
 - Choosing the right template size so livery text stays readable in game
+More resources: [BUS-SIMULATOR.ID](https://bus-simulator.id/)
